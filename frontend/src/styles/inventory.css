@@ -1,0 +1,69 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: auto;
+    margin-top: 1em;
+}  
+
+.inventory-header{
+    font-weight: 700;
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 5px;
+    margin-left: 7em;
+}
+
+.item-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 37%;
+    height: 50px;
+    margin-left: 12em;
+}  
+
+.item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 14%;
+    margin: 1.2em;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add shadow */
+}
+
+.reward-row {
+    display: flex;
+    /* flex-wrap: wrap; */
+    justify-content: center;
+    width: 60%;
+    margin-top:22em;
+    margin-left: 11em ;
+    height: 115px;
+}  
+
+.reward {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 14%;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(171, 56, 56, 0.1); 
+}
+
+
+.image {
+    width: 100%;
+    height: 100%;/* Adjust image height */
+    /* object-fit: cover; Ensure the image retains its aspect ratio */
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
